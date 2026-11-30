@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-30",
+ "title": "Physio Weekly for Sabaa: November 30, 2026",
+ "description": "Welcome to Physio Weekly for Sabaa. This is your weekly roundup of rehabilitation research and technology. We'll start with the scientific developments. A systematic review in Neurological sciences examined whether non-invasive brain stimulation adds value to task-oriented training for upper-limb recovery after stroke. The review pooled fourteen randomized trials with just over one thousand partic",
+ "summary": "Welcome to Physio Weekly for Sabaa. This is your weekly roundup of rehabilitation research and technology. We'll start with the scientific developments. A systematic review in Neurological sciences examined whether non-invasive brain stimulation adds value to task-oriented training for upper-limb recovery after stroke. The review pooled fourteen randomized trials with just over one thousand participants. In sham-controlled comparisons, combining brain stimulation with task-oriented training favored the combined approach for Fugl-Meyer motor function, with an effect size of zero point seven seven.",
+ "duration": 425,
+ "bytes": 2552544,
+ "stories": {
+  "scientific": [
+   {
+    "title": "Optimizing task-oriented training with non-invasive brain stimulation after stroke: a systematic review and meta-analysis",
+    "source": "Neurological sciences",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43079149/"
+   },
+   {
+    "title": "Virtual Reality and Body Weight-Supported Treadmill Training in Gait and Balance Rehabilitation After Stroke: A Systematic Review of Randomized Controlled Trials",
+    "source": "American journal of physical medicine & rehabilitation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43087127/"
+   },
+   {
+    "title": "The effect of music therapy on function in people with Parkinson's disease or parkinsonism: A systematic review and meta-analysis",
+    "source": "Clinical rehabilitation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43076026/"
+   },
+   {
+    "title": "High overall return-to-sport rates but lower return to preinjury level and predominantly time-based clearance after medial patellofemoral ligament reconstruction: a systematic review",
+    "source": "The Knee",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103022/"
+   },
+   {
+    "title": "Muscle Activation, Pain and Disability Changes With Rehabilitation Interventions in Patients With Rotator Cuff Tendinopathy: A Systematic Review",
+    "source": "JOSPT Open",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101920/"
+   },
+   {
+    "title": "Conservative management of piriformis syndrome: a systematic review of rehabilitation approaches and clinical outcomes",
+    "source": "Archives of orthopaedic and trauma surgery",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43079113/"
+   },
+   {
+    "title": "MobilityAPP: A Randomized Controlled Trial Evaluating Gait-Focused Physiotherapy in Parkinson Disease and Atypical Parkinsonian Syndromes",
+    "source": "Neurology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43077650/"
+   },
+   {
+    "title": "Augmenting Conventional Rehabilitation with Virtual Reality or Aerobic Exercise in Multiple Sclerosis: A Three-Arm Parallel-Group Superiority Randomized Controlled Trial",
+    "source": "NeuroRehabilitation",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101968/"
+   }
+  ],
+  "technology": [
+   {
+    "title": "Wearable wrist device could tailor stroke therapy approaches",
+    "source": "Today's Medical Developments",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVNxaG81QWhScEZDU1Vzc3kwVDEyRWt0TEVSZ1M0S2E0WGZNWUFLWnlwR1JTVmJKaEtCNU41WTF1aEU4a0lsdDI3dTJyeVB0Y0RDXzR2cmdGd0pmRDR4bWR5MkJYZTRKUVVwOWxHM3FBN3ZvUDNYWEt6dUFNRTZPRW5FZFo0TVMxNmIzVHlKaG4taU8yMlF1eS02RU5pdjgxaGtpVHJTQUxrTFFX?"
+   },
+   {
+    "title": "Rehabilitation in Ukraine is transitioning to a digital format: which tools help restore patients",
+    "source": "Судово-юридична газета",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaG1hS2N5eE03VGtBQ1BwNndSemdIdWJhWkE1ZUtaVi02UGZqUDF2SDUtUmdCVFRacjU1RW81R0hUVWQxZkdpaUV4NXA2cC05RkpQZzF5dE96ZnF4MFZKQ0VoZkxBOWh0elo3UGVnc2dxMlgycG1RUFkwcF9fc2JtOUctZjdVell5WERlbWFiblBPb1VUY0htY3d1a0dCd00tTVdkdVVNMmVRNm9rd0h4c3RoWERnU01GYXJLLWcwNEo3M0xfMHZzRkhzTVp3SFphcVgzLXcxSEduaklXUVdLeQ?"
+   },
+   {
+    "title": "Adding Pelvic Magnetic Stimulation to Biofeedback Halves Long-Term Muscle Spasm Recurrence",
+    "source": "Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnBHVUZmZ2FweldnMWh4dnpvTTIybklhYlJ6MjBSaFc2Ui1TWVpXdkxoWXhJVUU2MWNxR21pOU5OelZoYlJaMzYtSjNzS3RGaS01ZDhwU3lFN3duV2JIR3hOaGg5clJ6WjNaeGdDQlpzenlpay04WHl2TUJDV3YwaXlGUERDY2U5T3JNbXQzOG1md1RZclQ2WEc0NS1EYl9iaEhkSkg3T1NMZGI0RXNRak1pNG11dw?"
+   }
+  ]
+ },
+ "transcript": true
+}
