@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-07",
+ "title": "Physio Weekly for Sabaa: December 7, 2026",
+ "description": "Welcome to Physio Weekly for Sabaa. I'm your host. This week we review new evidence on home-based exercise for people with cancer, osteoarthritis management, pain neuroscience education, and cardiac rehabilitation, before turning to digital simulations, virtual reality, and wearable gait technology. First, a systematic review and meta-analysis published in Annals of Medicine examined home-based ex",
+ "summary": "Welcome to Physio Weekly for Sabaa. I'm your host. This week we review new evidence on home-based exercise for people with cancer, osteoarthritis management, pain neuroscience education, and cardiac rehabilitation, before turning to digital simulations, virtual reality, and wearable gait technology. First, a systematic review and meta-analysis published in Annals of Medicine examined home-based exercise programs built on cardiac rehabilitation principles for people living with cancer. The review included nine randomized trials with 632 participants.",
+ "duration": 456,
+ "bytes": 2741184,
+ "stories": {
+  "scientific": [
+   {
+    "title": "Home-based exercise interventions incorporating cardiac rehabilitation principles for people with cancer: a systematic review and meta-analysis",
+    "source": "Annals of medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42811812/"
+   },
+   {
+    "title": "Invasive and Transcutaneous Vagus Nerve Stimulation for Upper-Limb Recovery After Stroke: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "source": "Neuromodulation : journal of the International Neuromodulation Society",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43076839/"
+   },
+   {
+    "title": "Osteoarthritis Year In Review 2026: Rehabilitation and outcomes",
+    "source": "Osteoarthritis and cartilage",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139199/"
+   },
+   {
+    "title": "Pain Neuroscience Education in Fibromyalgia Syndrome: A Systematic Review and Meta-Analysis",
+    "source": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119824/"
+   },
+   {
+    "title": "Functional rehabilitation strategies for enhancing neuromuscular control after ACL reconstruction: A systematic review",
+    "source": "Hong Kong physiotherapy journal : official publication of the Hong Kong Physiotherapy Association Limited = Wu li chih liao",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42688795/"
+   },
+   {
+    "title": "Effects of blood flow restriction training combined with resistance training on lower-limb strength and sport-specific performance in athletes: a systematic review and meta-analysis",
+    "source": "Annals of medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42366542/"
+   },
+   {
+    "title": "Effects of exercise and respiratory training in children and adolescents with asthma: a systematic review and network meta-analysis",
+    "source": "Respiratory medicine",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112972/"
+   },
+   {
+    "title": "Responder analysis of adaptive postural balance cardiac rehabilitation exercise in patients with coronary artery disease and type 2 diabetes: secondary analysis of a randomized trial",
+    "source": "Scandinavian cardiovascular journal : SCJ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42791255/"
+   }
+  ],
+  "technology": [
+   {
+    "title": "Co-design study outlines digital simulations for person-centred physiotherapy reasoning",
+    "source": "Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHhWNWMybncwbUM2Yk9kZUZ4MmJicmZVWTdfMllHc2lMVTNYeHBKblhLR1hFdW5uaktRU2NjbHhVamVPQktzdEl4Zm5lNXJ1TnptVE5rWEZzNzFPUm9VYU04d0tmdERHOHRjclF4SWRNNW1kOWxHZlFISUlvVnozdDI4T1NqQUM1NVMyMkRjcnFWVHhJNWppemltT3NqNTBUOXZCcU1YekI3aURaRE5LVWR3?oc=5"
+   },
+   {
+    "title": "Meta-analysis finds small, low-certainty virtual reality benefit for post-stroke spatial neglect",
+    "source": "Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWRYYnZER21RNUxNdk9XRnM3ckNOLXU5a3FsWnNoeE45VkRvRmlYRjI2WE5qek15cU1kNC01YlpndGQ1N2hodWVGQU5ZTTI0QVJlZWFoczRncXdRamJpemJiSGU5ODVUVU5WeGtRMG9MV3o0YXJsTmF0Y1hITWFLNmpnR2Jlb1hCTDhEWGlmb3BmSUdCRGZHbUFYVTFWOFhTT3NCa0R6Z01uYjNhMDRNVXZjQnJJZ2dGUmtsRg?oc=5"
+   },
+   {
+    "title": "Passive Hip Exosuit Produces Temporary Transferable Gait Aftereffects in Healthy Adults",
+    "source": "Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ01UcUdSTFdEUHFoLTNLX1dLdmlfS1pYbWRJQjJTWHpVQUVDZnlvYzJGV0JYTVEwR2pad1JDdlhMYW1yNVlubU5FOG02Rl9Zd0ZtWmhWLW1HSlhYSFJwNVJSeVNTc0VSSHp4aDFTOHBuNVZxRVlocWpnaUtDTm1iS3JXZVc3WU9ZdkZsdjJsRVF5dmR0RHYwS0ZMUUVkZVNRVVpoVi1vZktEcGRHTFM1OV93?oc=5"
+   }
+  ]
+ },
+ "transcript": true
+}
